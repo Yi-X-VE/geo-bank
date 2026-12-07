@@ -105,7 +105,7 @@
     var analyses = DATA.items.filter(function (it) { return it.analysis; }).length;
     $('stat-count').textContent = DATA.items.length;
     $('stat-src').textContent = DATA.sources.length - 1;
-    $('stat-analysis').textContent = analyses;
+    $('stat-max').textContent = Core.totalScore(Core.buildList(DATA, 'all'));
     $('hero-sub').textContent = '客观题 ' + DATA.items.length + ' 道 · 单项选择 / 判断';
 
     renderBest();
